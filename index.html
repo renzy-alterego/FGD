@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FGD Markdown Builder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><b>FGD</b> Markdown Builder <span>Leader + ChatGPT Pro + Claude Max | Moral Support: 4</span></header>
+<nav class="actions" aria-label="Document actions"><button id="undo">Undo</button><button id="redo">Redo</button><button id="export">Export .md</button><span id="saveStatus" role="status"></span></nav>
+<nav class="modes" aria-label="Editor views"><button id="builderMode">Builder</button><button id="sourceMode">Source</button><button id="previewMode" aria-pressed="false">Preview</button></nav><div class="wrap"><section id="builder"><aside id="palette" aria-label="Block palette"></aside><main id="workspace" aria-label="Workspace"></main></section>
+<textarea aria-label="Markdown source" id="input" placeholder="Type Markdown dito..."># Full-Group Developer (FGD)
+
+**Human members:** 5
+**Active human members:** 1
+**AI assistants:** 2
+**Moral support units:** 4
+
+- Full-stack development
+- UI/UX design
+- Database administration
+- Quality assurance
+- Chapters 1-5
+
+> Human collaboration: Not implemented
+> Fault tolerance: Claude kapag GPT limited, GPT kapag Claude limited
+
+**Leader workload:** 100%
+**Member workload:** 0%
+**Grade distribution:** Equal
+**Subscription costs:** Leader
+**Critical dependency:** Leader's subscription
+</textarea>
+<div id="preview" role="region" aria-label="Markdown preview"></div>
+</div>
+<script src="vendor/marked.js"></script>
+<script src="script.js"></script>
+<script src="builder.js"></script>
+<script src="mobile.js"></script>
+</body>
+</html>
